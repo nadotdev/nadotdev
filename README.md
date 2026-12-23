@@ -10,7 +10,7 @@
   <a href="mailto:nadotdev@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"/></a>
 </p> -->
 
----
+<!-- --- -->
  
 ### Tech Stack
 
