@@ -31,8 +31,3 @@
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat&logo=claude&logoColor=white" alt="Claude Code" />
   <img src="https://img.shields.io/badge/OpenAI_Codex-412991?style=flat&logo=openai&logoColor=white" alt="OpenAI Codex" />
 </p>
-
-<p>
-  <img src="https://img.shields.io/badge/CLI-181717?style=flat&logo=gnubash&logoColor=white" alt="Command-line interface" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
-</p>
